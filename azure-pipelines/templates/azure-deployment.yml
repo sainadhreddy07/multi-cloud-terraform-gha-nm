@@ -28,7 +28,7 @@ stages:
         backendAzureRmUseEnvironmentVariablesForAuthentication: true
         backendAzureRmUseEntraIdForAuthentication: true
         backendAzureRmResourceGroupName: rg-tfstate-shared
-        backendAzureRmStorageAccountName: multicloudstorage001
+        backendAzureRmStorageAccountName: azbackendstorage001
         backendAzureRmContainerName: tfstate
         backendAzureRmKey: multi-cloud-terraform-gha-nm/azure.tfstate
     - task: TerraformTaskV4@4
@@ -90,7 +90,7 @@ stages:
         backendAzureRmUseEnvironmentVariablesForAuthentication: true
         backendAzureRmUseEntraIdForAuthentication: true
         backendAzureRmResourceGroupName: rg-tfstate-shared
-        backendAzureRmStorageAccountName: multicloudstorage001
+        backendAzureRmStorageAccountName: azbackendstorage001
         backendAzureRmContainerName: tfstate
         backendAzureRmKey: multi-cloud-terraform-gha-nm/azure.tfstate
     - task: TerraformTaskV4@4
@@ -131,7 +131,7 @@ stages:
         backendAzureRmUseEnvironmentVariablesForAuthentication: true
         backendAzureRmUseEntraIdForAuthentication: true
         backendAzureRmResourceGroupName: rg-tfstate-shared
-        backendAzureRmStorageAccountName: multicloudstorage001
+        backendAzureRmStorageAccountName: azbackendstorage001
         backendAzureRmContainerName: tfstate
         backendAzureRmKey: multi-cloud-terraform-gha-nm/azure.tfstate
     - task: TerraformTaskV4@4
