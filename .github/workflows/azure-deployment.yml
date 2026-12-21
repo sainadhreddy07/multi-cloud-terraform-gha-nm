@@ -87,7 +87,15 @@ jobs:
           tenant-id: ${{ secrets.AZURE_TENANT_ID }}
           subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
 
-      # Diagnostic step — add here
+      # Diagnostic step
+      - name: Verify Azure Tenant
+        run: |
+          echo "Authenticated tenant:"
+          az account show --query tenantId -o tsv
+
+          echo "Authenticated subscription:"
+          az account show --query id -o tsv
+          
       - name: Verify Azure Storage Backend Access
         run: |
           az storage blob list \
