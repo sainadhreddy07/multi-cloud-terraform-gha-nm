@@ -87,6 +87,15 @@ jobs:
           tenant-id: ${{ secrets.AZURE_TENANT_ID }}
           subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
 
+      # Diagnostic step — add here
+      - name: Verify Azure Storage Backend Access
+        run: |
+          az storage blob list \
+            --account-name azbackendstorage001 \
+            --container-name tfstate \
+            --auth-mode login \
+            --output table
+      
       - name: Setup Terraform
         uses: hashicorp/setup-terraform@v3
         with:
